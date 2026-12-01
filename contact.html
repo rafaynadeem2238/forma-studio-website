@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — FORMA STUDIO</title>
+<meta name="description" content="Start a conversation with FORMA Studio. Share your project type, budget and location through our demonstration inquiry form or email hello@formastudio.example.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact — FORMA STUDIO">
+<meta property="og:description" content="Start a conversation with FORMA Studio. Share your project type, budget and location through our demonstration inquiry form or email hello@formastudio.example.">
+<meta property="og:image" content="assets/images/og-image.jpg">
+<meta name="theme-color" content="#1E1E1C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231E1E1C'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23A68C68'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<div id="site-header"></div>
+<main id="main">
+<section class="page-head" aria-labelledby="c-h"><div class="wrap"><h1 class="d1" id="c-h" style="max-width:10ch"><span class="line-in"><span>Let’s talk about your project.</span></span></h1></div></section>
+<section class="wrap split" style="padding-bottom:9rem">
+<div class="c-1-5 info" data-reveal><p class="lead">Tell us about the site, the timeline and what the space should feel like.</p>
+<dl><dt>Email</dt><dd><a href="mailto:hello@formastudio.example">hello@formastudio.example</a></dd><dt>Phone</dt><dd>+971 4 000 0000</dd><dt>Response time</dt><dd>Within three working days</dd></dl>
+<div class="locs" style="grid-template-columns:1fr"><div><h3>Dubai</h3><p>Studio 12, Design Quarter, Dubai, UAE</p></div><div><h3>London</h3><p>4 Mercer Yard, London, UK</p></div><div><h3>Worldwide</h3><p>We travel for site visits and work remotely with clients across time zones.</p></div></div>
+<p style="margin-top:2rem;font-size:.82rem">Fictional demonstration details.</p></div>
+<form class="form c-7-12" id="inquiry" novalidate data-reveal aria-label="Project inquiry form">
+<div class="field full"><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="f-name-err"><span class="err" id="f-name-err"></span></div>
+<div class="field"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err"><span class="err" id="f-email-err"></span></div>
+<div class="field"><label for="f-phone">Phone number (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="f-phone-err"><span class="err" id="f-phone-err"></span></div>
+<div class="field"><label for="f-type">Project type</label><select id="f-type" name="type" required aria-describedby="f-type-err"><option value="">Select</option><option value="New residence">New residence</option><option value="Renovation">Renovation</option><option value="Interior architecture">Interior architecture</option><option value="Commercial space">Commercial space</option><option value="Hospitality">Hospitality</option><option value="Consulting">Consulting</option></select><span class="err" id="f-type-err"></span></div>
+<div class="field"><label for="f-budget">Approximate budget</label><select id="f-budget" name="budget" required aria-describedby="f-budget-err"><option value="">Select</option><option value="Under $250k">Under $250k</option><option value="$250k – $750k">$250k – $750k</option><option value="$750k – $2M">$750k – $2M</option><option value="Above $2M">Above $2M</option><option value="Not yet decided">Not yet decided</option></select><span class="err" id="f-budget-err"></span></div>
+<div class="field full"><label for="f-location">Project location</label><input id="f-location" name="location" required aria-describedby="f-location-err"><span class="err" id="f-location-err"></span></div>
+<div class="field full"><label for="f-message">Project description</label><textarea id="f-message" name="message" required aria-describedby="f-message-err"></textarea><span class="err" id="f-message-err"></span></div>
+<div class="full"><button class="btn solid" type="submit">Send inquiry</button></div>
+<div class="notice" id="form-result" tabindex="-1" hidden role="status"><h3>Thank you. This is a demonstration form.</h3><p>Your details passed validation, but nothing was sent or stored: this site has no backend. To contact the fictional studio by email, use the button below, which opens your mail app with your message ready to send.</p><p style="margin-top:1rem"><a class="btn" id="mailto" href="mailto:hello@formastudio.example">Open in email app</a></p></div>
+</form></section>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>
